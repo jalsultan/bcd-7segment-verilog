@@ -2,7 +2,7 @@
 
 A combinational BCD to 7-segment decoder, written in Verilog and verified with a self-checking testbench.
 
-This is a rebuild of a gate-level design I made in my Logic Design course at King Khalid University (2024). The original was designed by hand (truth table, K-maps, Boolean minimization) and simulated in LogicWorks 5. This version describes the same logic in Verilog.
+This is a rebuild of a gate-level design my team made in my Logic Design course at King Khalid University (2024). The original was designed by hand (truth table, K-maps, Boolean minimization) and simulated in LogicWorks 5. This version describes the same logic in Verilog.
 
 ## What the testbench found
 
